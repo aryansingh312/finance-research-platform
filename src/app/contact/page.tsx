@@ -15,7 +15,9 @@ export default function ContactPage() {
             <dd><LinkedInLink label="Aryan Singh" /></dd>
           </dl>
         </div>
-        <div className="border-t border-line py-7"><h2 className="text-xs font-semibold tracking-[0.14em] uppercase">Best fit</h2><p className="mt-4 text-base leading-7 text-muted">Research discussions, academic questions, mentorship, networking, internships, and feedback on finance writing.</p>
+        <div className="border-t border-line py-7">
+          <h2 className="text-xs font-semibold tracking-[0.14em] uppercase">Best fit</h2>
+          <p className="mt-4 text-base leading-7 text-muted">Research discussions, academic questions, mentorship, networking, internships, and feedback on finance writing.</p>
         </div>
       </section>
     </main>
