@@ -48,7 +48,6 @@ function tocLabel(block: ArticleBlock, slug: string) {
 export function ResearchArticle({ item, previous, next }: { item: ResearchItem; previous: ArticleNavigation; next: ArticleNavigation }) {
   const article = item.article;
   const author = item.author ?? "Aryan Singh";
-  const date = item.publicationDate ?? item.published;
   const blocks = item.blocks;
   const toc = blocks
     ? blocks.flatMap((block, index) => {
@@ -65,7 +64,7 @@ export function ResearchArticle({ item, previous, next }: { item: ResearchItem; 
           <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-semibold tracking-[0.12em] uppercase"><span className="text-accent">{item.slug === "behavioral-biases-in-investing" ? item.type : item.status}</span><span aria-hidden="true" className="text-line">/</span><span className="text-muted">{item.slug === "behavioral-biases-in-investing" ? item.status : "Publication"}</span></div>
           <h1 className="mt-5 font-display text-4xl leading-[1.02] tracking-[-0.045em] sm:text-6xl lg:text-7xl">{item.title}</h1>
           <p className="mt-6 max-w-3xl text-lg leading-8 text-muted sm:text-xl sm:leading-9">{item.subtitle ?? item.description}</p>
-          <dl className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-muted"><div className="flex items-center gap-1.5"><dt className="sr-only">Author</dt><dd>By {author}</dd></div><div aria-hidden="true">•</div><div className="flex items-center gap-1.5"><dt className="sr-only">Publication date</dt><dd>{date === "Date pending" ? "Date pending" : <time dateTime={item.slug === "ai-in-investing" ? "2026-07-04" : undefined}>Published {date}</time>}</dd></div><div aria-hidden="true">•</div><div className="flex items-center gap-1.5"><dt className="sr-only">Reading time</dt><dd>{item.readingTime}</dd></div></dl>
+          <p className="mt-8 text-sm text-muted">By {author}</p>
         </header>
 
         {item.type === "Flagship Project" ? <ResearchPaperCallout pdfUrl={item.pdfUrl} /> : null}
