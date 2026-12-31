@@ -1,3 +1,4 @@
+import { LinkedInLink } from "@/components/linkedin-link";
 import Link from "next/link";
 
 export function SiteFooter() {
@@ -7,7 +8,7 @@ export function SiteFooter() {
         <p>&copy; {new Date().getFullYear()} Aryan Singh</p>
         <div className="flex flex-wrap gap-x-5 gap-y-2">
           <Link href="/contact" className="transition-colors hover:text-ink">Contact</Link>
-          <Link href="/resume" className="transition-colors hover:text-ink">Resume</Link>
+          <Link href="/resume" className="transition-colors hover:text-ink">Resume</Link><LinkedInLink />
           <span>Independent research published for educational and informational purposes.</span>
         </div>
       </div>

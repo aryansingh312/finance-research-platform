@@ -51,7 +51,7 @@ export function KnowledgeArticlePage({ article, previous, next, related }: { art
   return <main className="mx-auto max-w-6xl px-6 sm:px-10"><article className="py-14 sm:py-20">
     <header className="max-w-4xl border-b border-line pb-10 sm:pb-12">
       <Link href="/library/knowledge" className="text-xs font-semibold tracking-[0.14em] text-muted uppercase transition-colors hover:text-accent">Finance Knowledge Base</Link>
-      <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-semibold tracking-[0.12em] uppercase"><span className="text-accent">{article.category}</span><span aria-hidden="true" className="text-line">/</span><span className="text-muted">{article.status}</span><span aria-hidden="true" className="text-line">/</span><span className="text-muted">{article.readingTime}</span></div>
+      <div className="mt-8 flex flex-wrap items-center gap-x-3 gap-y-2 text-xs font-semibold tracking-[0.12em] uppercase"><span className="text-accent">{article.category}</span><span aria-hidden="true" className="text-line">/</span><span className="text-muted">{article.status}</span></div>
       <h1 className="mt-6 font-display text-4xl leading-[1.02] tracking-[-0.045em] sm:text-6xl lg:text-7xl">{article.title}</h1>
       <p className="mt-6 max-w-3xl text-lg leading-8 text-muted sm:text-xl sm:leading-9">{article.purpose}</p>
     </header>
