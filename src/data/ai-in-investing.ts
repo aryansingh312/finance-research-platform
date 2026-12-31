@@ -92,7 +92,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "The research combines both qualitative and quantitative analysis."
+    "text": "The research combines qualitative business analysis with financial information. The valuation is qualitative: this paper does not show DCF calculations, valuation-multiple calculations, or other numerical valuation calculations. Views as of August 2026."
   },
   {
     "kind": "paragraph",
@@ -108,7 +108,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "A great company is not automatically a great investment. Investors sometimes confuse those two ideas. Buying an outstanding business at an unreasonable price can still produce disappointing returns. To avoid that mistake, this report uses several valuation methods, including the Price-to-Earnings (P/E) ratio, EV/EBITDA, PEG ratio, Discounted Cash Flow (DCF), and Price-to-Sales (P/S) ratio. Each method highlights different aspects of a company's value, making it possible to develop a more balanced investment view."
+    "text": "A great company is not automatically a great investment. Investors sometimes confuse those two ideas. Buying an outstanding business at an unreasonable price can still produce disappointing returns. This paper considers valuation qualitatively, using the business discussion and financial context presented here rather than showing DCF or valuation-multiple calculations."
   },
   {
     "kind": "paragraph",
@@ -2832,7 +2832,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 4,
-    "text": "Financial Health Score"
+    "text": "Subjective Financial Health Score"
   },
   {
     "kind": "paragraph",
@@ -2955,7 +2955,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 4,
-    "text": "Financial Health Score"
+    "text": "Subjective Financial Health Score"
   },
   {
     "kind": "paragraph",
@@ -3050,7 +3050,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 4,
-    "text": "Financial Health Score"
+    "text": "Subjective Financial Health Score"
   },
   {
     "kind": "paragraph",
@@ -3153,7 +3153,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 4,
-    "text": "Financial Health Score"
+    "text": "Subjective Financial Health Score"
   },
   {
     "kind": "paragraph",
@@ -3236,7 +3236,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 4,
-    "text": "Financial Health Score"
+    "text": "Subjective Financial Health Score"
   },
   {
     "kind": "paragraph",
@@ -3488,7 +3488,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 4,
-    "text": "Risk Rating-Medium"
+    "text": "Subjective Risk Rating-Medium"
   },
   {
     "kind": "heading",
@@ -3561,7 +3561,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 4,
-    "text": "Risk Rating-Low"
+    "text": "Subjective Risk Rating-Low"
   },
   {
     "kind": "heading",
@@ -3626,7 +3626,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 4,
-    "text": "Risk Rating-Medium"
+    "text": "Subjective Risk Rating-Medium"
   },
   {
     "kind": "heading",
@@ -3683,7 +3683,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 4,
-    "text": "Risk Rating-Medium"
+    "text": "Subjective Risk Rating-Medium"
   },
   {
     "kind": "heading",
@@ -3748,7 +3748,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 4,
-    "text": "Risk Rating-Medium to High"
+    "text": "Subjective Risk Rating-Medium to High"
   },
   {
     "kind": "heading",
@@ -3966,7 +3966,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "To avoid relying on a single metric, this chapter evaluates each company using several valuation methods, including the Price-to-Earnings (P/E) ratio, EV/EBITDA, PEG ratio, and Discounted Cash Flow (DCF). Each one highlights a different aspect of value, and together they provide a more balanced picture."
+    "text": "This chapter considers each company's valuation qualitatively. It does not show DCF calculations or valuation-multiple calculations; instead, it discusses business quality, financial context, expectations, and the risks that shape an investment view."
   },
   {
     "kind": "heading",
@@ -4003,7 +4003,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "A DCF analysis generally supports a high intrinsic value, although the final estimate depends heavily on assumptions about future AI demand. Small changes in growth projections can move the valuation significantly."
+    "text": "The qualitative case for NVIDIA depends heavily on expectations for future AI demand. Those expectations create valuation risk because the investment view can change if growth or competitive conditions disappoint."
   },
   {
     "kind": "heading",
@@ -4053,7 +4053,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "DCF models generally place Microsoft's intrinsic value close to its current market price, suggesting that investors are valuing the business reasonably."
+    "text": "Microsoft's valuation appears more reasonable in the context of its recurring revenue, cash generation, and business quality, although that remains a qualitative judgement rather than a calculated intrinsic value."
   },
   {
     "kind": "heading",
@@ -4103,7 +4103,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "DCF models frequently indicate that Alphabet is trading close to—or even slightly below—its estimated intrinsic value."
+    "text": "Alphabet appears comparatively attractive on a qualitative basis given its business quality, scale, and market expectations; this paper does not calculate an intrinsic value."
   },
   {
     "kind": "heading",
@@ -4145,7 +4145,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "DCF analysis suggests that much of Amazon's value depends on future cash flow generated by AWS and other high-margin businesses rather than retail operations."
+    "text": "Amazon's qualitative investment case depends heavily on future cash generation from AWS and other high-margin businesses rather than retail operations."
   },
   {
     "kind": "heading",
@@ -4195,7 +4195,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "DCF analysis produces a wide range of possible values because future market share gains remain uncertain."
+    "text": "AMD's qualitative valuation case remains sensitive to uncertain future market-share gains and execution."
   },
   {
     "kind": "heading",
@@ -4689,7 +4689,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 4,
-    "text": "By 2026"
+    "text": "Near term"
   },
   {
     "kind": "paragraph",
@@ -4834,12 +4834,12 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 1,
-    "text": "Chapter 10: Final Investment Ranking"
+    "text": "Chapter 10: Subjective Investment Ranking"
   },
   {
     "kind": "heading",
     "level": 3,
-    "text": "Final Investment Ranking"
+    "text": "Subjective Investment Ranking"
   },
   {
     "kind": "paragraph",
@@ -4855,7 +4855,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "The rankings below consider the complete picture rather than focusing on a single metric."
+    "text": "The rankings below are my subjective judgement, based on the complete picture rather than a single metric. They are not an objective or calculated ranking."
   },
   {
     "kind": "heading",
@@ -5047,7 +5047,7 @@ export const aiInInvestingBlocks: ArticleBlock[] = [
   {
     "kind": "heading",
     "level": 2,
-    "text": "Overall Ranking"
+    "text": "Overall Subjective Ranking"
   },
   {
     "kind": "table",

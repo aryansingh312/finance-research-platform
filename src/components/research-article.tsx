@@ -5,7 +5,6 @@ import { AiInvestingVisual, essentialVisualSections, type AiInvestingVisualId } 
 import { CompetitiveMoatsVisual, competitiveMoatsVisualSections, type CompetitiveMoatsVisualId } from "@/components/competitive-moats-visuals";
 import { BehavioralBiasesVisual, behavioralBiasesVisualSections, type BehavioralBiasesVisualId } from "@/components/behavioral-biases-visuals";
 import { PaymentNetworksVisual, paymentNetworksVisualSections, type PaymentNetworksVisualId } from "@/components/payment-networks-visuals";
-import { ResearchPaperCallout } from "@/components/research-paper-callout";
 import { TableOfContents } from "@/components/table-of-contents";
 import type { ResearchItem } from "@/data/research";
 
@@ -65,8 +64,6 @@ export function ResearchArticle({ item, previous, next }: { item: ResearchItem; 
           <p className="mt-6 max-w-3xl text-lg leading-8 text-muted sm:text-xl sm:leading-9">{item.subtitle ?? item.description}</p>
           <dl className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm text-muted"><div className="flex items-center gap-1.5"><dt className="sr-only">Author</dt><dd>By {author}</dd></div><div aria-hidden="true">•</div><div className="flex items-center gap-1.5"><dt className="sr-only">Publication date</dt><dd><time dateTime={item.slug === "ai-in-investing" ? "2026-07-04" : undefined}>Published {date}</time></dd></div><div aria-hidden="true">•</div><div className="flex items-center gap-1.5"><dt className="sr-only">Reading time</dt><dd>{item.readingTime}</dd></div></dl>
         </header>
-
-        {item.type === "Flagship Project" ? <ResearchPaperCallout pdfUrl={item.pdfUrl} /> : null}
 
         <details className="mt-8 border-y border-line py-4 lg:hidden"><summary className="cursor-pointer text-xs font-semibold tracking-[0.14em] uppercase">Table of contents</summary><TableOfContents entries={toc} /></details>
         <div className="mt-12 grid gap-12 lg:grid-cols-[12.5rem_minmax(0,46rem)] lg:gap-16">

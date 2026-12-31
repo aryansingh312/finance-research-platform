@@ -3,7 +3,7 @@ import { competitiveMoatsBlocks, competitiveMoatsReadingTime } from "@/data/comp
 import { behavioralBiasesBlocks, behavioralBiasesReadingTime } from "@/data/behavioral-biases";
 import { paymentNetworksBlocks, paymentNetworksReadingTime } from "@/data/payment-networks";
 
-export type ResearchStatus = "Final Draft" | "Complete" | "In progress";
+export type ResearchStatus = "Complete" | "In progress";
 
 export type ResearchItem = {
   slug: string;
@@ -44,7 +44,7 @@ export const researchItems: ResearchItem[] = [
   {
     slug: "ai-in-investing",
     type: "Flagship Project",
-    status: "Final Draft",
+    status: "Complete",
     title: "AI in Investing",
     description: "Which AI companies are actually worth owning over the next decade?",
     published: "2026",
@@ -107,7 +107,7 @@ export const researchItems: ResearchItem[] = [
   {
     slug: "competitive-moats-ai-era",
     type: "Flagship Project",
-    status: "Final Draft",
+    status: "Complete",
     title: "Competitive Moats in the AI Era",
     description: "Why do some companies continue outperforming competitors for decades while others gradually disappear?",
     published: "2026",
@@ -120,7 +120,7 @@ export const researchItems: ResearchItem[] = [
   {
     slug: "payment-networks",
     type: "Flagship Project",
-    status: "Final Draft",
+    status: "Complete",
     title: "The Evolution of Payment Networks",
     subtitle: "The Business Models Behind Visa and Mastercard's Global Dominance",
     description: "An independent analysis of how Visa and Mastercard built dominant global payment networks through network effects, scalable business models, regulation, and durable competitive advantages.",
@@ -136,7 +136,7 @@ export const researchItems: ResearchItem[] = [
   {
     slug: "behavioral-biases-in-investing",
     type: "Research Paper",
-    status: "Final Draft",
+    status: "Complete",
     title: "Behavioral Biases in Investing",
     subtitle: "How Investor Psychology Influences Stock Market Decision-Making",
     description: "How investor psychology influences stock market decision-making.",

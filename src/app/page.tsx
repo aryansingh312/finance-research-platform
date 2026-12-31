@@ -5,7 +5,6 @@ import { companies } from "@/data/library";
 const latestResearch = [
   {
     type: "Project",
-    status: "Final draft",
     title: "Competitive Moats in the AI Era",
     href: "/research/competitive-moats-ai-era",
     summary: "How artificial intelligence is reshaping the durability and sources of competitive advantage.",
@@ -19,7 +18,6 @@ const latestResearch = [
   },
   {
     type: "Flagship Project",
-    status: "Final draft",
     title: "The Evolution of Payment Networks",
     href: "/research/payment-networks",
     summary: "The business models behind Visa and Mastercard's global dominance.",
@@ -73,7 +71,7 @@ export default function Home() {
           <SectionHeading title="Featured research" href="/research" linkLabel="View all research" />
           <article className="grid gap-8 bg-[color-mix(in_srgb,var(--ink)_5%,transparent)] p-7 sm:p-10 lg:grid-cols-[minmax(0,1.35fr)_minmax(14rem,0.65fr)] lg:items-end">
             <div>
-              <p className="text-xs font-semibold tracking-[0.14em] text-accent uppercase">Flagship project / Final draft</p>
+              <p className="text-xs font-semibold tracking-[0.14em] text-accent uppercase">Flagship project</p>
               <h3 className="mt-3 font-display text-3xl leading-tight tracking-[-0.035em] sm:text-4xl">AI in Investing</h3>
               <p className="mt-4 max-w-2xl text-sm leading-6 text-muted">
                 An examination of how artificial intelligence is changing investment research, decision-making, and the enduring importance of human judgment.
@@ -93,7 +91,7 @@ export default function Home() {
           <div className="grid divide-y divide-line md:grid-cols-3 md:divide-x md:divide-y-0">
             {latestResearch.map((item, index) => (
               <Link key={item.title} href={item.href} className={`group block cursor-pointer py-7 transition-colors hover:bg-[color-mix(in_srgb,var(--ink)_4%,transparent)] md:py-3 ${index === 0 ? "md:pr-7" : "md:px-7"} ${index === latestResearch.length - 1 ? "md:pr-0" : ""}`}>
-                <p className="text-xs font-semibold tracking-[0.14em] text-accent uppercase">{item.type} / {item.status}</p>
+                <p className="text-xs font-semibold tracking-[0.14em] text-accent uppercase">{item.type}</p>
                 <h3 className="mt-3 font-display text-2xl leading-tight tracking-[-0.025em] group-hover:underline group-hover:decoration-line group-hover:underline-offset-4">{item.title}</h3>
                 <p className="mt-4 text-sm leading-6 text-muted">{item.summary}</p>
               </Link>

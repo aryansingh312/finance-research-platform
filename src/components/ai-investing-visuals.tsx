@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 export type AiInvestingVisualId = "ecosystem" | "business-models" | "monetization" | "moats" | "financial-strength" | "risks" | "valuation";
 
 function Figure({ title, caption, children }: { title: string; caption: string; children: ReactNode }) {
-  return <figure className="mt-10 border border-line p-5 sm:p-7"><p className="text-xs font-semibold tracking-[0.14em] uppercase">Analysis visual</p><h3 className="mt-3 font-display text-xl tracking-[-0.02em] text-ink">{title}</h3><div className="mt-7 overflow-x-auto">{children}</div><figcaption className="mt-6 border-t border-line pt-4 text-sm leading-6 text-muted">{caption}<span className="mt-2 block text-xs">Source: Information presented in this article.</span></figcaption></figure>;
+  return <figure className="mt-10 border border-line p-5 sm:p-7"><p className="text-xs font-semibold tracking-[0.14em] uppercase">Analysis visual</p><h3 className="mt-3 font-display text-xl tracking-[-0.02em] text-ink">{title}</h3><div className="mt-7 overflow-x-auto">{children}</div><figcaption className="mt-6 border-t border-line pt-4 text-sm leading-6 text-muted">{caption}<span className="mt-2 block text-xs">Author&apos;s qualitative assessment</span></figcaption></figure>;
 }
 
 function Box({ x, y, width, height, title, lines, accent = false }: { x: number; y: number; width: number; height: number; title: string; lines: string[]; accent?: boolean }) {
