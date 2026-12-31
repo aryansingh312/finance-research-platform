@@ -23,7 +23,7 @@ export const competitiveMoatsBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "This dissertation started with what appeared to be a relatively straightforward objective:"
+    "text": "This research project started with what appeared to be a relatively straightforward objective:"
   },
   {
     "kind": "paragraph",
@@ -103,7 +103,7 @@ export const competitiveMoatsBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "That distinction shaped every chapter of this dissertation."
+    "text": "That distinction shaped every chapter of this research project."
   },
   {
     "kind": "paragraph",
@@ -144,7 +144,7 @@ export const competitiveMoatsBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "This dissertation explored competitive advantage from multiple perspectives rather than relying on a single analytical lens."
+    "text": "This research project explored competitive advantage from multiple perspectives rather than relying on a single analytical lens."
   },
   {
     "kind": "paragraph",
@@ -224,7 +224,7 @@ export const competitiveMoatsBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "This idea influenced the development of several original frameworks throughout the dissertation, including the Competitive Advantage Lifecycle, the Business Iceberg Framework, the Intelligence Partnership Model and the Continuous Research Loop."
+    "text": "This idea influenced the development of several original frameworks throughout the research project, including the Competitive Advantage Lifecycle, the Business Iceberg Framework, the Intelligence Partnership Model and the Continuous Research Loop."
   },
   {
     "kind": "paragraph",
@@ -236,7 +236,7 @@ export const competitiveMoatsBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "Finally, the dissertation considered the growing influence of artificial intelligence."
+    "text": "Finally, the research project considered the growing influence of artificial intelligence."
   },
   {
     "kind": "paragraph",
@@ -321,7 +321,7 @@ export const competitiveMoatsBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "Personally, I think this was the biggest insight of the entire dissertation."
+    "text": "Personally, I think this was the biggest insight of the entire research project."
   },
   {
     "kind": "paragraph",
@@ -389,7 +389,7 @@ export const competitiveMoatsBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "This dissertation suggests a more balanced interpretation."
+    "text": "This research project suggests a more balanced interpretation."
   },
   {
     "kind": "paragraph",
@@ -498,7 +498,7 @@ export const competitiveMoatsBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "This dissertation broadly agrees with those ideas."
+    "text": "This research project broadly agrees with those ideas."
   },
   {
     "kind": "paragraph",
@@ -563,7 +563,7 @@ export const competitiveMoatsBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "This dissertation fundamentally changed the order in which I evaluate companies."
+    "text": "This research project fundamentally changed the order in which I evaluate companies."
   },
   {
     "kind": "paragraph",
@@ -635,7 +635,7 @@ export const competitiveMoatsBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "The frameworks developed throughout this dissertation were designed with precisely this objective in mind."
+    "text": "The frameworks developed throughout this research project were designed with precisely this objective in mind."
   },
   {
     "kind": "paragraph",
@@ -786,7 +786,7 @@ export const competitiveMoatsBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "If someone asked me what this dissertation is really about, I don't think I would answer,"
+    "text": "If someone asked me what this research project is really about, I don't think I would answer,"
   },
   {
     "kind": "paragraph",
@@ -902,7 +902,7 @@ export const competitiveMoatsBlocks: ArticleBlock[] = [
   },
   {
     "kind": "paragraph",
-    "text": "If this dissertation leaves readers with one lasting idea, I hope it is this:"
+    "text": "If this research project leaves readers with one lasting idea, I hope it is this:"
   },
   {
     "kind": "paragraph",
