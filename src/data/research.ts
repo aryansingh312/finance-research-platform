@@ -5,6 +5,7 @@ import { paymentNetworksBlocks, paymentNetworksReadingTime } from "@/data/paymen
 import { networkEffectsBlocks, networkEffectsReadingTime } from "@/data/network-effects-paper";
 
 export type ResearchStatus = "Complete" | "In progress";
+export type ResearchReference = { title: string; detail: string; href?: string };
 
 export type ResearchItem = {
   slug: string;
@@ -21,6 +22,8 @@ export type ResearchItem = {
   author?: string;
   publicationDate?: string;
   pdfUrl?: string;
+  scopeNote?: string;
+  references?: ResearchReference[];
   blocks?: ArticleBlock[];
   article?: {
     introduction: string[];
@@ -101,14 +104,16 @@ export const researchItems: ResearchItem[] = [
       },
       footnotes: ["This article uses AI as a subject of analysis; the framework reflects the author's independent research process.", "Illustrative values are included to clarify the framework and should not be read as measured industry data."],
       references: [
-        { title: "Source archive", detail: "Primary company disclosures, investor materials, and research notes consulted during the project." },
+        { title: "NIST AI Risk Management Framework 1.0", detail: "Authoritative framework for identifying, measuring, and managing AI risks; used to separate the paper’s AI-risk discussion from the author’s investment analysis.", href: "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-ai-rmf-10" },
+        { title: "Company Form 10-K filings", detail: "Primary financial and risk disclosures for the company case studies; the paper’s qualitative conclusions are the author’s analysis, not company guidance.", href: "https://www.sec.gov/answers/reada10k.htm" },
       ],
     },
+    scopeNote: "This is an original investment-research framework and company comparison. Its workflow recommendations are the author’s analysis; financial and company-specific claims should be read alongside the underlying SEC filings rather than as an independent dataset.",
   },
   {
     slug: "competitive-moats-ai-era",
     type: "Flagship Project",
-    status: "Complete",
+    status: "In progress",
     title: "Competitive Moats in the AI Era",
     description: "Why do some companies continue outperforming competitors for decades while others gradually disappear?",
     published: "2026",
@@ -117,6 +122,11 @@ export const researchItems: ResearchItem[] = [
     takeaways: [],
     sections: [],
     blocks: competitiveMoatsBlocks,
+    scopeNote: "This is an unfinished synthesis of the author’s company research. The moat frameworks are original analytical tools informed by established strategy concepts; the paper does not claim to be a peer-reviewed study or a causal test of outperformance.",
+    references: [
+      { title: "Michael E. Porter, ‘How Competitive Forces Shape Strategy’", detail: "Foundational strategy research on industry structure and competitive forces; the paper’s moat frameworks are original extensions, not a reproduction of Porter’s model.", href: "https://hbr.org/1979/03/how-competitive-forces-shape-strategy" },
+      { title: "SEC: How to Read a 10-K", detail: "Primary-source guide used to direct readers to company business, risk, and financial disclosures.", href: "https://www.sec.gov/answers/reada10k.htm" },
+    ],
   },
   {
     slug: "payment-networks",
@@ -133,6 +143,13 @@ export const researchItems: ResearchItem[] = [
     takeaways: [],
     sections: [],
     blocks: paymentNetworksBlocks,
+    scopeNote: "The paper combines established payment-system concepts with the author’s comparison of Visa, Mastercard, and American Express. It is not a current market-share dataset and does not replace the companies’ filings or regulatory disclosures.",
+    references: [
+      { title: "BIS/CPMI: The roles of central banks and central bank money in the evolving payment system", detail: "Institutional source for payment-system structure, safety, efficiency, and network effects.", href: "https://www.bis.org/publications/roles-central-banks-and-central-bank-money-evolving-payment-system_2.pdf" },
+      { title: "Visa FY2024 Form 10-K", detail: "Primary company disclosure for Visa’s payment-network business and risks.", href: "https://www.sec.gov/Archives/edgar/data/1403161/000140316125000017/v-20241231.htm" },
+      { title: "Mastercard 2024 Form 10-K", detail: "Primary company disclosure for Mastercard’s payment-network business and risks.", href: "https://www.sec.gov/Archives/edgar/data/1141391/000114139125000011/ma-20241231.htm" },
+      { title: "American Express FY2024 Form 10-K", detail: "Primary disclosure for the closed-loop issuer, lender, merchant-acquirer, and network comparison.", href: "https://www.sec.gov/Archives/edgar/data/4962/000000496225000016/axp-20241231.htm" },
+    ],
   },
   {
     slug: "behavioral-biases-in-investing",
@@ -148,6 +165,11 @@ export const researchItems: ResearchItem[] = [
     takeaways: [],
     sections: [],
     blocks: behavioralBiasesBlocks,
+    scopeNote: "This paper is an educational synthesis of behavioral-finance concepts and investing examples. The bias descriptions are not presented as a new empirical study, and the practical recommendations are the author’s interpretation.",
+    references: [
+      { title: "Kahneman and Tversky, ‘Prospect Theory: An Analysis of Decision under Risk’", detail: "Foundational research on decision-making under risk, including the distinction between gains and losses.", href: "https://doi.org/10.2307/1914185" },
+      { title: "SEC Investor Bulletin: How to Read a 10-K", detail: "Primary-source reading guidance used to distinguish behavioral interpretation from company-reported evidence.", href: "https://www.sec.gov/investor/pubs/reada10k.pdf" },
+    ],
   },
   {
     slug: "how-network-effects-create-billion-dollar-companies",
@@ -155,13 +177,18 @@ export const researchItems: ResearchItem[] = [
     status: "Complete",
     title: "How Network Effects Create Billion-Dollar Companies",
     description: "A qualitative study of how network effects reinforce competitive advantage across six company case studies—and why participation alone is not enough.",
-    published: "Date pending",
+    published: "Draft — date pending",
     readingTime: networkEffectsReadingTime,
     author: "Aryan Singh",
     thesis: "To what extent do network effects create sustainable competitive advantages and superior long-term shareholder returns in modern businesses?",
     takeaways: [],
     sections: [],
     blocks: networkEffectsBlocks,
+    scopeNote: "This paper is an unfinished qualitative study. The six case studies and the network-effects framework are the author’s synthesis; no causal estimate is made that network effects alone create superior shareholder returns.",
+    references: [
+      { title: "Katz and Shapiro, ‘Network Externalities, Competition, and Compatibility’", detail: "Foundational economic treatment of network externalities, competition, and compatibility.", href: "https://doi.org/10.2307/1912667" },
+      { title: "BIS: The roles of central banks and central bank money in the evolving payment system", detail: "Institutional source for the claim that payment systems can exhibit network effects; not a source for the paper’s company conclusions.", href: "https://www.bis.org/publications/roles-central-banks-and-central-bank-money-evolving-payment-system_2.pdf" },
+    ],
   },
 ];
 

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { CompanyLogo } from "@/components/company-logo";
-import { companies } from "@/data/library";
+import { companies, publishedLabel } from "@/data/library";
 
 const latestResearch = [
   {
@@ -105,7 +105,7 @@ export default function Home() {
             {companies.map((company) => (
               <Link key={company.slug} href={`/library/companies/${company.slug}`} className="group flex min-h-24 cursor-pointer flex-col justify-between border-b border-r border-line px-4 py-4 transition-colors hover:bg-ink hover:text-canvas sm:px-5">
                 <div className="flex items-center gap-2.5"><CompanyLogo company={company} /><span className="font-display text-xl tracking-[-0.02em]">{company.name}</span></div>
-                <span className="mt-3 text-[0.62rem] font-semibold tracking-[0.1em] text-muted uppercase group-hover:text-canvas/70">{company.sector} · {company.coverageStatus}</span>
+                <span className="mt-3 text-[0.62rem] font-semibold tracking-[0.1em] text-muted uppercase group-hover:text-canvas/70">{company.sector} · {publishedLabel(company.coverageStatus)}</span>
               </Link>
             ))}
           </div>

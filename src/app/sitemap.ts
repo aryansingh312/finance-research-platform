@@ -5,7 +5,7 @@ import { knowledgeArticles } from "@/data/knowledge";
 import { researchItems } from "@/data/research";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://example.com";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://aryan-singh-research.vercel.app";
   const staticPages = ["", "/about", "/contact", "/resume", "/research", "/library", "/library/companies", "/library/knowledge", "/library/frameworks", "/search"];
 
   return [

@@ -1,9 +1,12 @@
+import type { Metadata } from "next";
 import { PageIntro } from "@/components/page-intro";
 import { SearchExplorer, type SearchEntry } from "@/components/search-explorer";
 import { companies } from "@/data/library";
 import { knowledgeArticles } from "@/data/knowledge";
 import { frameworks } from "@/data/frameworks";
 import { researchItems } from "@/data/research";
+
+export const metadata: Metadata = { title: "Search", description: "Search the company research, papers, frameworks, and finance knowledge base." };
 
 const entries: SearchEntry[] = [
   ...researchItems.map((item) => ({ title: item.title, description: item.description, href: `/research/${item.slug}`, category: item.type })),

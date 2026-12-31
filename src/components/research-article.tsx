@@ -73,12 +73,17 @@ export function ResearchArticle({ item, previous, next }: { item: ResearchItem; 
           <aside className="hidden lg:block"><nav aria-label="Table of contents" className="sticky top-8 max-h-[calc(100vh-4rem)] overflow-y-auto border-l border-line pl-5"><p className="text-xs font-semibold tracking-[0.14em] uppercase">Contents</p><TableOfContents entries={toc} /></nav></aside>
           <div className="min-w-0">
             {blocks ? <LongformContent blocks={blocks} articleTitle={item.title} articleSlug={item.slug} /> : <LegacyContent item={item} />}
+            {item.scopeNote || item.references?.length || article?.references?.length ? <ResearchSources scopeNote={item.scopeNote} references={item.references ?? article?.references ?? []} /> : null}
             <ArticleNavigation previous={previous} next={next} />
           </div>
         </div>
       </article>
     </main>
   );
+}
+
+function ResearchSources({ scopeNote, references }: { scopeNote?: string; references: NonNullable<ResearchItem["references"]> }) {
+  return <section id="research-sources" className="mt-16 border-t border-line pt-8 scroll-mt-8"><h2 className="font-display text-2xl tracking-[-0.03em]">Sources &amp; scope</h2>{scopeNote ? <p className="mt-4 text-base leading-7 text-muted">{scopeNote}</p> : null}{references.length ? <ol className="mt-6 space-y-4 text-sm leading-6 text-muted">{references.map((reference, index) => <li className="grid grid-cols-[1.75rem_1fr] gap-3" key={reference.title}><span className="font-medium text-accent">{String(index + 1).padStart(2, "0")}</span><span>{reference.href ? <a className="font-semibold text-ink underline decoration-line underline-offset-4 transition-colors hover:text-accent" href={reference.href} target="_blank" rel="noreferrer">{reference.title}</a> : <span className="font-semibold text-ink">{reference.title}</span>}<span className="mt-1 block">{reference.detail}</span></span></li>)}</ol> : null}</section>;
 }
 
 function LongformContent({ blocks, articleTitle, articleSlug }: { blocks: ArticleBlock[]; articleTitle: string; articleSlug: string }) {

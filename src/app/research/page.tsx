@@ -1,6 +1,9 @@
+import type { Metadata } from "next";
 import { PageIntro } from "@/components/page-intro";
 import { ResearchCard } from "@/components/research-card";
 import { researchItems } from "@/data/research";
+
+export const metadata: Metadata = { title: "Research", description: "Published and in-progress research on businesses, markets, investing, and competitive advantage." };
 
 export default function ResearchPage() {
   const projects = researchItems.filter((item) => item.type === "Flagship Project" || item.type === "Project");

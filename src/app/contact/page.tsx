@@ -1,10 +1,13 @@
+import type { Metadata } from "next";
 import { LinkedInLink } from "@/components/linkedin-link";
 import { PageIntro } from "@/components/page-intro";
+
+export const metadata: Metadata = { title: "Contact", description: "Contact Aryan Singh about finance research, business analysis, and writing." };
 
 export default function ContactPage() {
   return (
     <main className="mx-auto max-w-6xl px-6 sm:px-10">
-      <PageIntro eyebrow="Contact" title="Start a conversation." description="I welcome conversations about finance, independent research, undergraduate study, and opportunities to learn from thoughtful investors and operators." />
+      <PageIntro eyebrow="Contact" title="Start a conversation." description="I welcome conversations about finance, independent research, and opportunities to learn from thoughtful investors and operators." />
       <section className="max-w-3xl py-12 sm:py-16">
         <div className="border-t border-line py-7">
           <h2 className="text-xs font-semibold tracking-[0.14em] uppercase">Contact details</h2>

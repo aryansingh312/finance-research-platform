@@ -1,5 +1,8 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { PageIntro } from "@/components/page-intro";
+
+export const metadata: Metadata = { title: "Research Library", description: "Company research, finance knowledge, and investment frameworks." };
 
 const collections = [{ href: "/library/companies", title: "Company Research", description: "Business models, financial analysis, and investment theses for selected global companies." }, { href: "/library/knowledge", title: "Finance Knowledge Base", description: "Clear, practical explanations of the concepts behind business and investment analysis." }, { href: "/library/frameworks", title: "Investment Frameworks", description: "Original mental models for assessing industries, business quality, and competitive advantage." }];
 
