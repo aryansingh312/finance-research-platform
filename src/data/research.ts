@@ -174,7 +174,7 @@ export const researchItems: ResearchItem[] = [
   {
     slug: "how-network-effects-create-billion-dollar-companies",
     type: "Research Paper",
-    status: "Complete",
+    status: "In progress",
     title: "How Network Effects Create Billion-Dollar Companies",
     description: "A qualitative study of how network effects reinforce competitive advantage across six company case studies—and why participation alone is not enough.",
     published: "Draft — date pending",

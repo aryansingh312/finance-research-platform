@@ -11,7 +11,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const item = getResearchItem(slug);
   if (!item) return {};
-  return { title: item.title, description: item.subtitle ?? item.description };
+  const description = item.subtitle ?? item.description;
+  return { title: item.title, description, alternates: { canonical: `/research/${item.slug}` }, openGraph: { title: item.title, description, type: "article", url: `/research/${item.slug}` }, twitter: { card: "summary_large_image", title: item.title, description } };
 }
 
 export default async function ResearchDetailPage({ params }: { params: Promise<{ slug: string }> }) {

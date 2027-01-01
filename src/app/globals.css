@@ -47,7 +47,8 @@ a { color: inherit; }
 .company-logo-image { opacity: 0.72; }
 
 .dark .company-logo-image {
-  filter: brightness(0) invert(1);
+  filter: none;
+  opacity: 0.9;
 }
 
 .font-display { font-family: var(--font-display); }

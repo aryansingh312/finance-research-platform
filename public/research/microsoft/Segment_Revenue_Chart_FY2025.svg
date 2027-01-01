@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+  <title id="title">Microsoft FY2025 segment revenue</title>
+  <desc id="desc">Productivity and Business Processes 120.8 billion dollars, Intelligent Cloud 106.3 billion dollars, and More Personal Computing 54.6 billion dollars.</desc>
+  <rect width="900" height="520" fill="#f8f8f5"/>
+  <g fill="#17211d" font-family="Arial, sans-serif">
+    <text x="60" y="58" font-size="28" font-weight="700">Microsoft FY2025 segment revenue</text>
+    <text x="60" y="88" font-size="17" fill="#56635b">US$ billions · rounded from the FY2025 Form 10-K</text>
+    <text x="60" y="452" font-size="16" fill="#56635b">Productivity and Business Processes</text>
+    <text x="360" y="452" font-size="16" fill="#56635b">Intelligent Cloud</text>
+    <text x="635" y="452" font-size="16" fill="#56635b">More Personal Computing</text>
+    <text x="155" y="150" font-size="22" font-weight="700">120.8</text>
+    <text x="450" y="205" font-size="22" font-weight="700">106.3</text>
+    <text x="730" y="340" font-size="22" font-weight="700">54.6</text>
+  </g>
+  <rect x="80" y="170" width="220" height="250" fill="#345b40"/>
+  <rect x="365" y="225" width="220" height="195" fill="#4e8060"/>
+  <rect x="650" y="360" width="220" height="60" fill="#86a88d"/>
+  <line x1="55" y1="420" x2="875" y2="420" stroke="#d7d9d4" stroke-width="2"/>
+</svg>

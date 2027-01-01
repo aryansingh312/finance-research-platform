@@ -74,7 +74,7 @@ export default function Home() {
               <p className="text-xs font-semibold tracking-[0.14em] text-accent uppercase">Flagship project</p>
               <h3 className="mt-3 font-display text-3xl leading-tight tracking-[-0.035em] sm:text-4xl">AI in Investing</h3>
               <p className="mt-4 max-w-2xl text-sm leading-6 text-muted">
-                An examination of how artificial intelligence is changing investment research, decision-making, and the enduring importance of human judgment.
+                It examines which AI companies are worth owning over the next decade.
               </p>
             </div>
             <div>

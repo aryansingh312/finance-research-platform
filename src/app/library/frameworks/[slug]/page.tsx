@@ -9,7 +9,10 @@ export function generateStaticParams() { return frameworks.map(({ slug }) => ({ 
 
 export async function generateMetadata({ params }: FrameworkPageProps): Promise<Metadata> {
   const framework = getFramework((await params).slug);
-  return framework ? { title: `${framework.title} | Framework Library`, description: framework.purpose } : {};
+  if (!framework) return {};
+  const title = `${framework.title} | Framework Library`;
+  const description = framework.purpose;
+  return { title, description, alternates: { canonical: `/library/frameworks/${framework.slug}` }, openGraph: { title, description, type: "article", url: `/library/frameworks/${framework.slug}` }, twitter: { card: "summary_large_image", title, description } };
 }
 
 export default async function FrameworkPage({ params }: FrameworkPageProps) {

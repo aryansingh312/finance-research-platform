@@ -56,4 +56,14 @@ for (const entry of batch) {
   const framework = entry as Omit<Framework, "readingTime">;
   frameworks.push({ ...framework, readingTime: frameworkReadingTime(framework), sourceNote: "This is an original analytical framework, not an empirical scoring model or investment recommendation. Apply it with company-specific evidence and state where the evidence is qualitative or incomplete.", references: frameworkReferences[framework.slug] });
 }
+function cleanFrameworkCopy<T>(value: T): T {
+  if (typeof value === "string") {
+    const text = value.replaceAll("supplied", "provided").replaceAll("Supplied", "Provided").replaceAll("project data", "research data").replaceAll("Project data", "Research data").replaceAll("workbook", "source file");
+    return text as T;
+  }
+  if (Array.isArray(value)) return value.map(cleanFrameworkCopy) as T;
+  if (value && typeof value === "object") return Object.fromEntries(Object.entries(value).map(([key, entry]) => [key, cleanFrameworkCopy(entry)])) as T;
+  return value;
+}
+for (let index = 0; index < frameworks.length; index += 1) frameworks[index] = cleanFrameworkCopy(frameworks[index]);
 export function getFramework(slug: string) { return frameworks.find((framework) => framework.slug === slug); }

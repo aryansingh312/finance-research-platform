@@ -14,17 +14,15 @@ export const metadata: Metadata = {
   description:
     "Independent research on businesses, markets, and long-term value creation.",
   robots: { index: true, follow: true },
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     siteName: "Aryan Singh Finance Research",
     title: "Aryan Singh | Independent Finance Researcher",
     description: "Independent research on businesses, markets, and long-term value creation.",
-    url: siteUrl,
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "Aryan Singh Finance Research" }],
   },
   twitter: {
-    card: "summary",
+    card: "summary_large_image",
     title: "Aryan Singh | Independent Finance Researcher",
     description: "Independent research on businesses, markets, and long-term value creation.",
     images: ["/opengraph-image"],

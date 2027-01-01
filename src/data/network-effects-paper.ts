@@ -571,6 +571,10 @@ const encodedBlocks = [
 ].join("");
 
 const sourceBlocks = JSON.parse(gunzipSync(Buffer.from(encodedBlocks, "base64")).toString("utf8")) as ArticleBlock[];
-export const networkEffectsBlocks: ArticleBlock[] = sourceBlocks.map((block) => block.kind === "paragraph"
-  ? { ...block, text: block.text.replace(String.raw`[\frac{n(n-1)}{2}]`, "n(n − 1) / 2") }
-  : block);
+export const networkEffectsBlocks: ArticleBlock[] = sourceBlocks.map((block) => {
+  if (block.kind !== "paragraph") return block;
+  const text = block.text
+    .replace(String.raw`[\frac{n(n-1)}{2}]`, "n(n − 1) / 2")
+    .replace("presented as supplied, not as a newly verified bibliography.", "presented as a preliminary bibliography, not as a newly verified bibliography. Unverified references: every entry in the list below remains unverified for this publication.");
+  return { ...block, text };
+});

@@ -10,7 +10,9 @@ export function generateStaticParams() { return companies.map(({ slug }) => ({ s
 export async function generateMetadata({ params }: CompanyPageProps): Promise<Metadata> {
   const company = getCompany((await params).slug);
   if (!company) return {};
-  return { title: `${company.name} research`, description: `Independent research on ${company.name}: its business model, financial analysis, and long-term investment thesis.` };
+  const title = `${company.name} research`;
+  const description = `Independent research on ${company.name}: its business model, financial analysis, and long-term investment thesis.`;
+  return { title, description, alternates: { canonical: `/companies/${company.slug}` }, openGraph: { title, description, type: "article", url: `/companies/${company.slug}` }, twitter: { card: "summary_large_image", title, description } };
 }
 
 export default async function CompanyPage({ params }: CompanyPageProps) {

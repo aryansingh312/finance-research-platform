@@ -45,6 +45,27 @@ const microsoftSections: ReportSection[] = [
   { id: "key-lessons", title: "Key Lessons", paragraphs: ["My central lesson is that Microsoft sells convenience. The software brings customers in, subscriptions keep them engaged, and integrated workflows make leaving expensive and disruptive.", "A second lesson is that Microsoft is funding AI from an already strong business. The research’s emphasis is not on AI rescuing a weak model, but on a balanced mix of subscriptions, cloud, cash flow, and margins providing the capacity to pursue AI growth."] },
 ];
 
+const microsoftRevenueSection = microsoftSections.find((section) => section.id === "revenue-breakdown");
+if (microsoftRevenueSection) {
+  microsoftRevenueSection.paragraphs = [
+    "The research uses three business segments to explain Microsoft’s revenue architecture: Productivity & Business Processes, Intelligent Cloud, and More Personal Computing. Productivity & Business Processes is associated with Microsoft 365, LinkedIn, and Dynamics; Intelligent Cloud is associated with Azure; and More Personal Computing includes Windows, Xbox, Surface, and Bing.",
+    "Microsoft’s FY2025 Form 10-K reports segment revenue of US$120.8B for Productivity and Business Processes, US$106.3B for Intelligent Cloud, and US$54.6B for More Personal Computing. These rounded figures reconcile to total company revenue of US$281.7B."
+  ];
+  microsoftRevenueSection.table = {
+    caption: "Microsoft FY2025 segment revenue from the FY2025 Form 10-K. US$ billions, rounded.",
+    headers: ["Segment", "FY2025 revenue"],
+    rows: [["Productivity and Business Processes", "120.8"], ["Intelligent Cloud", "106.3"], ["More Personal Computing", "54.6"], ["Total company revenue", "281.7"]],
+  };
+  microsoftRevenueSection.figures = [{
+    src: "/research/microsoft/Segment_Revenue_Chart_FY2025.svg",
+    alt: "Bar chart showing Microsoft FY2025 segment revenue of 120.8 billion dollars for Productivity and Business Processes, 106.3 billion for Intelligent Cloud, and 54.6 billion for More Personal Computing.",
+    caption: "Microsoft FY2025 segment revenue, rounded from the Form 10-K figures reported in millions.",
+    width: 900,
+    height: 520,
+  }];
+  microsoftRevenueSection.diagram = { title: "Revenue Architecture", caption: "Microsoft’s FY2025 revenue is reported across Productivity and Business Processes, Intelligent Cloud, and More Personal Computing.", kind: "flow", nodes: [{ id: "productivity", label: "Productivity · $120.8B" }, { id: "cloud", label: "Cloud · $106.3B" }, { id: "personal", label: "Personal computing · $54.6B" }], links: [] };
+}
+
 const microsoftReadingWords = microsoftSections.flatMap((section) => [...(section.paragraphs ?? []), section.callout?.text ?? ""]).join(" ").trim().split(/\s+/).filter(Boolean).length;
 const microsoft: Company = { slug: "microsoft", sourceLinks: [{ label: "Microsoft FY2025 Form 10-K (SEC)", href: "https://www.sec.gov/Archives/edgar/data/789019/000095017025100235/msft-20250630.htm" }], name: "Microsoft", sector: "Enterprise software and cloud", coverageStatus: "Complete", readingTime: `${Math.ceil(microsoftReadingWords / 220)} min read`, reportSummary: "An independent company research report on Microsoft’s enterprise workflow, recurring revenue, Azure and AI opportunity, financial performance, capital allocation, risks, and long-term investment thesis.", investmentSnapshot: [{ label: "My recommendation", value: "BUY (Long-Term)", detail: "My stated long-term conclusion." }, { label: "Core strength", value: "Enterprise workflow", detail: "Integrated software, subscriptions, and costly switching." }, { label: "Financial profile", value: "Cash generative", detail: "FY2025 free cash flow of US$71.611B, calculated as operating cash flow less additions to property and equipment." }, { label: "Growth drivers", value: "Azure, AI & security", detail: "Existing businesses cited by I as growth opportunities." }, { label: "Valuation context", value: "Qualitative", detail: "No source-backed multiple or fair-value estimate is published." }, { label: "Primary watch items", value: "AI execution", detail: "Infrastructure returns, cloud competition, regulation, and expectations." }], sectionOrder: ["executive-summary", "business-overview", "business-model", "revenue-breakdown", "competitive-advantages", "industry-context", "financial-performance", "capital-allocation", "risks", "valuation-context", "investment-thesis", "key-lessons"], sections: microsoftSections };
 
@@ -193,7 +214,19 @@ const moodysSections: ReportSection[] = [
 const moodysReadingWords = moodysSections.flatMap((section) => [...(section.paragraphs ?? []), section.callout?.text ?? ""]).join(" ").trim().split(/\s+/).filter(Boolean).length;
 const moodys: Company = { slug: "moodys", name: "Moody's", sector: "Financial information", coverageStatus: "Complete", readingTime: `${Math.ceil(moodysReadingWords / 220)} min read`, reportSummary: "An independent company research report on Moody’s Ratings and Analytics franchises, trust moat, FY2023–FY2024 source-backed financial history, capital allocation, risks, valuation context, and long-term investment thesis.", investmentSnapshot: [{ label: "My view", value: "Long-term compounder", detail: "A trusted financial-infrastructure business in my framing; this is separate from a valuation recommendation." }, { label: "FY2024 reported revenue", value: "$7.088B", detail: "GAAP revenue for the year ended December 31, 2024." }, { label: "FY2024 reported FCF", value: "$2.521B", detail: "Company-defined FCF: operating cash flow of $2.838B less capital additions of $0.317B." }, { label: "Core business", value: "Credit & risk intelligence", detail: "Credit ratings and financial-risk intelligence through Ratings and Analytics." }, { label: "Core advantages", value: "Trust & recognition", detail: "Reputation, regulatory recognition, historical data, pricing power, and a growing Analytics subscription base." }, { label: "Growth drivers", value: "Financial complexity", detail: "Debt markets, Analytics subscriptions, AI, private credit, regulation, climate risk, and financial intelligence." }, { label: "Valuation context", value: "Premium-quality framing", detail: "No target multiple, fair value, or timing guidance is supplied." }, { label: "Primary watch items", value: "Cycles & credibility", detail: "Debt issuance, rates, regulation, reputation, competition, AI, and geopolitical fragmentation." }], sourceLinks: [{ label: "FY2024 Form 10-K (SEC)", href: "https://www.sec.gov/Archives/edgar/data/1059556/000105955625000025/mco-20241231.htm" }], sectionOrder: ["executive-summary", "business-overview", "business-model", "revenue-breakdown", "competitive-advantages", "industry-context", "financial-performance", "capital-allocation", "risks", "valuation-context", "investment-thesis", "key-lessons"], sections: moodysSections };
 
-export const companies: Company[] = [apple, microsoft, nvidia, google, amazon, meta, visa, mastercard, americanExpress, moodys];
+const publicCopyReplacements: [string, string][] = [["supplied", "provided"], ["Supplied", "Provided"], ["project data", "research data"], ["Project data", "Research data"], ["supplemental workbook", "supplemental source file"], ["cited by I", "I cite"]];
+function cleanPublicCopy<T>(value: T): T {
+  if (typeof value === "string") {
+    let text = value as unknown as string;
+    for (const [from, to] of publicCopyReplacements) text = text.replaceAll(from, to);
+    return text as T;
+  }
+  if (Array.isArray(value)) return value.map(cleanPublicCopy) as T;
+  if (value && typeof value === "object") return Object.fromEntries(Object.entries(value).map(([key, entry]) => [key, cleanPublicCopy(entry)])) as T;
+  return value;
+}
+
+export const companies: Company[] = cleanPublicCopy([apple, microsoft, nvidia, google, amazon, meta, visa, mastercard, americanExpress, moodys]);
 export const knowledgeTopics = ["DCF", "Cost of Capital", "Capital Allocation", "ROIC", "Owner Earnings", "Free Cash Flow", "Economic Indicators", "Portfolio Management", "Corporate Finance"];
 export const frameworks = ["Competitive Moats", "Industry Analysis", "Business Quality", "Company Evaluation"];
 export function getCompany(slug: string) { return companies.find((company) => company.slug === slug); }
