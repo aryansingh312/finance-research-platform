@@ -15,6 +15,7 @@ const assetByCompany: Record<Company["slug"], string> = {
 };
 
 const wordmarkCompanies = new Set<Company["slug"]>(["amazon", "nvidia", "visa", "moodys"]);
+const darkModeLogoExceptions = new Set<Company["slug"]>(["microsoft", "american-express"]);
 
 export function CompanyLogo({ company }: { company: Company }) {
   const isWordmark = wordmarkCompanies.has(company.slug);
@@ -26,7 +27,7 @@ export function CompanyLogo({ company }: { company: Company }) {
         alt=""
         width={28}
         height={28}
-        className={`${isWordmark ? "h-5 w-7" : "size-5"} company-logo-image object-contain`}
+        className={`${isWordmark ? "h-5 w-7" : "size-5"} company-logo-image object-contain ${darkModeLogoExceptions.has(company.slug) ? "logo-dark-detail" : ""}`}
       />
     </span>
   );

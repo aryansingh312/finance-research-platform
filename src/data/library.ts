@@ -214,7 +214,29 @@ const moodysSections: ReportSection[] = [
 const moodysReadingWords = moodysSections.flatMap((section) => [...(section.paragraphs ?? []), section.callout?.text ?? ""]).join(" ").trim().split(/\s+/).filter(Boolean).length;
 const moodys: Company = { slug: "moodys", name: "Moody's", sector: "Financial information", coverageStatus: "Complete", readingTime: `${Math.ceil(moodysReadingWords / 220)} min read`, reportSummary: "An independent company research report on Moody’s Ratings and Analytics franchises, trust moat, FY2023–FY2024 source-backed financial history, capital allocation, risks, valuation context, and long-term investment thesis.", investmentSnapshot: [{ label: "My view", value: "Long-term compounder", detail: "A trusted financial-infrastructure business in my framing; this is separate from a valuation recommendation." }, { label: "FY2024 reported revenue", value: "$7.088B", detail: "GAAP revenue for the year ended December 31, 2024." }, { label: "FY2024 reported FCF", value: "$2.521B", detail: "Company-defined FCF: operating cash flow of $2.838B less capital additions of $0.317B." }, { label: "Core business", value: "Credit & risk intelligence", detail: "Credit ratings and financial-risk intelligence through Ratings and Analytics." }, { label: "Core advantages", value: "Trust & recognition", detail: "Reputation, regulatory recognition, historical data, pricing power, and a growing Analytics subscription base." }, { label: "Growth drivers", value: "Financial complexity", detail: "Debt markets, Analytics subscriptions, AI, private credit, regulation, climate risk, and financial intelligence." }, { label: "Valuation context", value: "Premium-quality framing", detail: "No target multiple, fair value, or timing guidance is supplied." }, { label: "Primary watch items", value: "Cycles & credibility", detail: "Debt issuance, rates, regulation, reputation, competition, AI, and geopolitical fragmentation." }], sourceLinks: [{ label: "FY2024 Form 10-K (SEC)", href: "https://www.sec.gov/Archives/edgar/data/1059556/000105955625000025/mco-20241231.htm" }], sectionOrder: ["executive-summary", "business-overview", "business-model", "revenue-breakdown", "competitive-advantages", "industry-context", "financial-performance", "capital-allocation", "risks", "valuation-context", "investment-thesis", "key-lessons"], sections: moodysSections };
 
-const publicCopyReplacements: [string, string][] = [["supplied", "provided"], ["Supplied", "Provided"], ["project data", "research data"], ["Project data", "Research data"], ["supplemental workbook", "supplemental source file"], ["cited by I", "I cite"]];
+const publicCopyReplacements: [string, string][] = [
+  ["The research project presents", "This report presents"],
+  ["The research project identifies", "This report identifies"],
+  ["The research project records", "This report records"],
+  ["the research project presents", "this report presents"],
+  ["the research project identifies", "this report identifies"],
+  ["the research project records", "this report records"],
+  ["The supplemental project data records", "The supplemental data shows"],
+  ["the project data records", "the data shows"],
+  ["the project data shows", "the data shows"],
+  ["from the project data", "from the research data"],
+  ["covered by the project data", "covered by the report"],
+  ["The supplied segment chart presents", "The segment chart presents"],
+  ["The supplied data shows", "The data shows"],
+  ["The supplied material does not", "The available material does not"],
+  ["the supplied numerical source", "the available numerical source"],
+  ["supplied", "provided"],
+  ["Supplied", "Provided"],
+  ["project data", "research data"],
+  ["Project data", "Research data"],
+  ["supplemental workbook", "supplemental source file"],
+  ["cited by I", "I cite"],
+];
 function cleanPublicCopy<T>(value: T): T {
   if (typeof value === "string") {
     let text = value as unknown as string;
